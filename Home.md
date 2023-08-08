@@ -76,7 +76,7 @@ A disadvantage of this approach is that the user is bound to the software versio
 
 ## Build QMS
 
-1. [Configure and build the Routino library][routino] using the mingw64 toolchain.
+1. [build routino] using the mingw64 toolchain.
 1. Use the `Visual Studio 17 2022` generator for the `x64` architecture to compile QuaZip and QMS with the CMake build system. The following description is based on the use of the CMake command-line tool. All CMake configuration settings are saved in a configuration file `CfgGisinternals.cfg` the content of which is discussed [later on this page][cfgfile]. The information given in this configuration file can easily be applied when working with the CMake-gui. 
 1. Configure and build the [QuaZip library][quazip] (without BZip2). ***QuaZip depends on zlib which should be taken from the GISInternals package using its DLL filename convention.***
     1. Adjust the settings for QuaZip, Qt5, and zlib in the CMake [configuration file][cfgfile] for QuaZip.
